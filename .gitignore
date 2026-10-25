@@ -1,0 +1,15 @@
+﻿# Local datasets and exports
+data/
+
+# SQL Server database files
+*.bak
+*.bacpac
+*.mdf
+*.ldf
+
+# Local configuration and temporary files
+.env
+*.log
+Thumbs.db
+.DS_Store
+~$*
