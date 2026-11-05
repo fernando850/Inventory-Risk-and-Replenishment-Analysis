@@ -76,3 +76,94 @@ All nine low-coverage products have outstanding purchase orders expected on June
 **SQL Scripts:**
 - [03_purchasing.sql](sql/03_purchasing.sql) — Outstanding purchase orders and incoming inventory quantities.
 - [03b_purchasing_analysis.sql](sql/03b_purchasing.sql) — Combined purchasing and inventory coverage analysis using CTEs.
+
+## 4. Inventory Stock Overview
+
+**Objective:** Consolidate inventory information into a single dataset to evaluate stock levels, inventory values, and potential replenishment or overstocking risks.
+
+**Methodology:** Using SQL, I joined `Warehouse.StockItems` and `Warehouse.StockItemHoldings` to retrieve each product's current inventory, reorder threshold, target stock level, and last recorded unit cost.
+
+I calculated inventory value by multiplying `QuantityOnHand` by `LastCostPrice` and used `CASE` statements to classify inventory into four categories:
+
+- **Out of Stock:** No units currently available.
+- **Below Reorder:** Inventory at or below the reorder threshold.
+- **Within Target Range:** Inventory above the reorder threshold but at or below the target stock level.
+- **Above Target:** Inventory exceeding the target stock level.
+
+I also created two binary indicators, `IsBelowReorder` and `IsAboveTarget`, to support inventory monitoring and KPI calculations in Power BI.
+
+### Key Findings
+
+The consolidated dataset provides a product-level overview of inventory conditions, allowing the identification of products requiring replenishment and those potentially carrying excess stock.
+
+The analysis also enables inventory value calculations and stock status comparisons across the product catalog.
+
+### Business Insights
+
+Evaluating inventory against both reorder thresholds and target stock levels provides a more comprehensive view of inventory health than focusing solely on low-stock products.
+
+Products below their reorder thresholds may require replenishment, while those exceeding their target levels warrant further investigation for potential overstocking. However, purchasing decisions should also consider historical demand, supplier lead times, and outstanding purchase orders.
+
+**SQL Script:** [04_stock_overview.sql](sql/04_stock_overview.sql)
+
+---
+
+## 5. Product Category Analysis
+
+**Objective:** Organize inventory by product category to support category-level analysis, reporting, and inventory performance comparisons.
+
+**Methodology:** Using SQL, I joined `Warehouse.StockItemStockGroups` and `Warehouse.StockGroups` to identify the stock groups associated with each product.
+
+The resulting dataset contains `StockItemID`, `StockGroupID`, and `StockGroupName`, enabling relationships between inventory records and product categories in Power BI.
+
+Because products can belong to multiple stock groups, the dataset preserves these many-to-many relationships.
+
+### Key Findings
+
+The analysis establishes a mapping between products and their associated stock groups, allowing inventory information to be filtered and analyzed by category.
+
+Some products belong to multiple categories, meaning category-level inventory totals may overlap.
+
+### Business Insights
+
+Category-level analysis helps identify which product groups contribute most to inventory value and where replenishment or excess stock risks are concentrated.
+
+However, because individual products may belong to multiple stock groups, category totals should not be added together to calculate overall inventory value. Doing so could result in double-counting.
+
+**SQL Script:** [05_product_groups.sql](sql/05_product_groups.sql)
+
+---
+
+## 6. Power BI — Inventory Health & Replenishment Dashboard
+
+**Objective:** Transform the SQL analysis into an interactive dashboard that supports inventory monitoring, replenishment decisions, and identification of stock-related risks.
+
+**Methodology:** I imported the SQL datasets into Power BI and established relationships using `StockItemID`.
+
+I used DAX measures and calculated columns to develop inventory KPIs, classify products by risk, and support interactive filtering.
+
+The dashboard includes:
+
+- **Inventory KPIs:** Total inventory value, low-stock SKUs, low-stock percentage, units sold in the last 90 days, and outstanding purchase order units.
+- **Inventory Status:** Classification of products based on current inventory levels, reorder thresholds, target stock levels, and estimated days of supply.
+- **Demand Coverage:** Visualization of estimated days of supply to highlight products at risk of stockouts.
+- **Product-Level Analysis:** Detailed inventory table displaying quantities on hand, reorder levels, target levels, days of supply, and inventory status.
+- **Interactive Filters:** Product category and inventory status slicers for targeted analysis.
+
+### Key Findings
+
+The dashboard consolidates inventory, demand, and purchasing information into a single analytical view.
+
+It enables users to identify products with limited inventory coverage, monitor outstanding replenishment quantities, and investigate products potentially carrying excess inventory.
+
+### Business Insights
+
+Integrating inventory levels, historical sales, and purchasing information provides a more complete picture of inventory health.
+
+While low inventory levels may indicate replenishment needs, incoming purchase orders and demand patterns must also be considered to avoid unnecessary purchasing.
+
+The dashboard demonstrates how SQL and Power BI can transform operational data into actionable insights for inventory planning and management.
+
+**Dashboard Files:**
+- [Power BI Dashboard](dashboard/Inventory%20Dashboard.pbix)
+- [Dashboard PDF](dashboard/Inventory%20Dashboard.pdf)
