@@ -1,0 +1,27 @@
+/*
+ * Query: Product Stock Groups
+ * Database: WideWorldImporters
+ *
+ * Description:
+ * Retrieves stock group IDs and names associated with each product.
+ * A product may belong to multiple stock groups.
+ *
+ * Purpose:
+ * Enables inventory analysis and filtering by product category
+ * in Power BI.
+ */
+USE WideWorldImporters;
+GO
+
+SELECT
+    sisg.StockItemID,
+    sg.StockGroupID,
+    sg.StockGroupName
+
+FROM Warehouse.StockItemStockGroups AS sisg
+INNER JOIN Warehouse.StockGroups AS sg
+    ON sisg.StockGroupID = sg.StockGroupID
+
+ORDER BY
+    sisg.StockItemID,
+    sg.StockGroupName;

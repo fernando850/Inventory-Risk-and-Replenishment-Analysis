@@ -4,7 +4,9 @@
 SELECT
     IL.StockItemID,
 
-    -- Total quantity sold during the period
+    S.StockItemName,
+
+  
     SUM(IL.Quantity) AS UnitsSoldLast90Days,
 
     -- Average daily sales over 90 days
@@ -28,6 +30,9 @@ JOIN Sales.Invoices AS I
 JOIN Warehouse.StockItemHoldings AS SI
     ON IL.StockItemID = SI.StockItemID
 
+JOIN Warehouse.StockItems AS S
+    ON IL.StockItemID = S.StockItemID
+
 -- Include invoices from the latest 90 calendar dates in the dataset
 WHERE I.InvoiceDate >= DATEADD(
     DAY,
@@ -36,7 +41,7 @@ WHERE I.InvoiceDate >= DATEADD(
 )
 
 GROUP BY
-    IL.StockItemID
+    IL.StockItemID, S.StockItemName
 
 ORDER BY
     EstimatedDaysOfSupply ASC;

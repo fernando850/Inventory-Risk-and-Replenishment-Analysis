@@ -1,0 +1,443 @@
+StockItemID,StockGroupID,StockGroupName
+1,6,Computing Novelties
+1,1,Novelty Items
+1,7,USB Novelties
+2,6,Computing Novelties
+2,1,Novelty Items
+2,7,USB Novelties
+3,6,Computing Novelties
+3,1,Novelty Items
+4,6,Computing Novelties
+4,1,Novelty Items
+4,7,USB Novelties
+5,6,Computing Novelties
+5,1,Novelty Items
+5,7,USB Novelties
+6,6,Computing Novelties
+6,1,Novelty Items
+6,7,USB Novelties
+7,6,Computing Novelties
+7,1,Novelty Items
+7,7,USB Novelties
+8,6,Computing Novelties
+8,1,Novelty Items
+8,7,USB Novelties
+9,6,Computing Novelties
+9,1,Novelty Items
+9,7,USB Novelties
+10,6,Computing Novelties
+10,1,Novelty Items
+10,7,USB Novelties
+11,6,Computing Novelties
+11,1,Novelty Items
+11,7,USB Novelties
+12,6,Computing Novelties
+12,1,Novelty Items
+12,7,USB Novelties
+13,6,Computing Novelties
+13,1,Novelty Items
+13,7,USB Novelties
+14,6,Computing Novelties
+14,1,Novelty Items
+14,7,USB Novelties
+15,6,Computing Novelties
+15,1,Novelty Items
+15,7,USB Novelties
+16,6,Computing Novelties
+16,3,Mugs
+16,1,Novelty Items
+17,6,Computing Novelties
+17,3,Mugs
+17,1,Novelty Items
+18,6,Computing Novelties
+18,3,Mugs
+18,1,Novelty Items
+19,6,Computing Novelties
+19,3,Mugs
+19,1,Novelty Items
+20,6,Computing Novelties
+20,3,Mugs
+20,1,Novelty Items
+21,6,Computing Novelties
+21,3,Mugs
+21,1,Novelty Items
+22,6,Computing Novelties
+22,3,Mugs
+22,1,Novelty Items
+23,6,Computing Novelties
+23,3,Mugs
+23,1,Novelty Items
+24,6,Computing Novelties
+24,3,Mugs
+24,1,Novelty Items
+25,6,Computing Novelties
+25,3,Mugs
+25,1,Novelty Items
+26,6,Computing Novelties
+26,3,Mugs
+26,1,Novelty Items
+27,6,Computing Novelties
+27,3,Mugs
+27,1,Novelty Items
+28,6,Computing Novelties
+28,3,Mugs
+28,1,Novelty Items
+29,6,Computing Novelties
+29,3,Mugs
+29,1,Novelty Items
+30,6,Computing Novelties
+30,3,Mugs
+30,1,Novelty Items
+31,6,Computing Novelties
+31,3,Mugs
+31,1,Novelty Items
+32,6,Computing Novelties
+32,3,Mugs
+32,1,Novelty Items
+33,6,Computing Novelties
+33,3,Mugs
+33,1,Novelty Items
+34,6,Computing Novelties
+34,3,Mugs
+34,1,Novelty Items
+35,6,Computing Novelties
+35,3,Mugs
+35,1,Novelty Items
+36,6,Computing Novelties
+36,3,Mugs
+36,1,Novelty Items
+37,6,Computing Novelties
+37,3,Mugs
+37,1,Novelty Items
+38,6,Computing Novelties
+38,3,Mugs
+38,1,Novelty Items
+39,6,Computing Novelties
+39,3,Mugs
+39,1,Novelty Items
+40,6,Computing Novelties
+40,3,Mugs
+40,1,Novelty Items
+41,6,Computing Novelties
+41,3,Mugs
+41,1,Novelty Items
+42,6,Computing Novelties
+42,3,Mugs
+42,1,Novelty Items
+43,6,Computing Novelties
+43,3,Mugs
+43,1,Novelty Items
+44,6,Computing Novelties
+44,3,Mugs
+44,1,Novelty Items
+45,6,Computing Novelties
+45,3,Mugs
+45,1,Novelty Items
+46,6,Computing Novelties
+46,3,Mugs
+46,1,Novelty Items
+47,6,Computing Novelties
+47,3,Mugs
+47,1,Novelty Items
+48,6,Computing Novelties
+48,3,Mugs
+48,1,Novelty Items
+49,6,Computing Novelties
+49,3,Mugs
+49,1,Novelty Items
+50,6,Computing Novelties
+50,3,Mugs
+50,1,Novelty Items
+51,6,Computing Novelties
+51,3,Mugs
+51,1,Novelty Items
+52,6,Computing Novelties
+52,3,Mugs
+52,1,Novelty Items
+53,6,Computing Novelties
+53,3,Mugs
+53,1,Novelty Items
+54,6,Computing Novelties
+54,3,Mugs
+54,1,Novelty Items
+55,6,Computing Novelties
+55,3,Mugs
+55,1,Novelty Items
+56,6,Computing Novelties
+56,3,Mugs
+56,1,Novelty Items
+57,6,Computing Novelties
+57,3,Mugs
+57,1,Novelty Items
+58,1,Novelty Items
+58,9,Toys
+59,1,Novelty Items
+59,9,Toys
+60,1,Novelty Items
+60,9,Toys
+61,1,Novelty Items
+61,9,Toys
+62,1,Novelty Items
+62,9,Toys
+63,1,Novelty Items
+63,9,Toys
+64,1,Novelty Items
+64,9,Toys
+65,1,Novelty Items
+65,9,Toys
+66,1,Novelty Items
+66,9,Toys
+67,1,Novelty Items
+67,9,Toys
+68,1,Novelty Items
+68,9,Toys
+69,1,Novelty Items
+69,9,Toys
+70,1,Novelty Items
+70,9,Toys
+71,1,Novelty Items
+71,9,Toys
+72,1,Novelty Items
+72,9,Toys
+73,1,Novelty Items
+73,9,Toys
+74,1,Novelty Items
+74,9,Toys
+75,1,Novelty Items
+75,9,Toys
+76,2,Clothing
+76,6,Computing Novelties
+76,4,T-Shirts
+77,2,Clothing
+77,6,Computing Novelties
+77,4,T-Shirts
+78,2,Clothing
+78,6,Computing Novelties
+78,4,T-Shirts
+79,2,Clothing
+79,6,Computing Novelties
+79,4,T-Shirts
+80,2,Clothing
+80,6,Computing Novelties
+80,4,T-Shirts
+81,2,Clothing
+81,6,Computing Novelties
+81,4,T-Shirts
+82,2,Clothing
+82,6,Computing Novelties
+82,4,T-Shirts
+83,2,Clothing
+83,6,Computing Novelties
+83,4,T-Shirts
+84,2,Clothing
+84,6,Computing Novelties
+84,4,T-Shirts
+85,2,Clothing
+85,6,Computing Novelties
+85,4,T-Shirts
+86,2,Clothing
+86,6,Computing Novelties
+86,4,T-Shirts
+87,2,Clothing
+87,6,Computing Novelties
+87,4,T-Shirts
+88,2,Clothing
+88,6,Computing Novelties
+88,4,T-Shirts
+89,2,Clothing
+89,6,Computing Novelties
+89,4,T-Shirts
+90,2,Clothing
+90,6,Computing Novelties
+90,4,T-Shirts
+91,2,Clothing
+91,6,Computing Novelties
+91,4,T-Shirts
+92,2,Clothing
+92,6,Computing Novelties
+92,4,T-Shirts
+93,2,Clothing
+93,6,Computing Novelties
+93,4,T-Shirts
+94,2,Clothing
+94,6,Computing Novelties
+94,4,T-Shirts
+95,2,Clothing
+95,6,Computing Novelties
+95,4,T-Shirts
+96,2,Clothing
+96,6,Computing Novelties
+96,4,T-Shirts
+97,2,Clothing
+97,6,Computing Novelties
+97,4,T-Shirts
+98,2,Clothing
+98,6,Computing Novelties
+98,4,T-Shirts
+99,2,Clothing
+99,6,Computing Novelties
+99,4,T-Shirts
+100,2,Clothing
+100,6,Computing Novelties
+100,4,T-Shirts
+101,2,Clothing
+101,6,Computing Novelties
+101,4,T-Shirts
+102,2,Clothing
+103,2,Clothing
+104,2,Clothing
+105,2,Clothing
+106,2,Clothing
+107,2,Clothing
+108,2,Clothing
+109,2,Clothing
+110,2,Clothing
+111,2,Clothing
+112,2,Clothing
+113,2,Clothing
+114,2,Clothing
+115,2,Clothing
+116,2,Clothing
+117,2,Clothing
+118,2,Clothing
+118,8,Furry Footwear
+119,2,Clothing
+119,8,Furry Footwear
+120,2,Clothing
+120,8,Furry Footwear
+121,2,Clothing
+121,8,Furry Footwear
+122,2,Clothing
+122,8,Furry Footwear
+123,2,Clothing
+123,8,Furry Footwear
+124,2,Clothing
+124,8,Furry Footwear
+125,2,Clothing
+125,8,Furry Footwear
+126,2,Clothing
+126,8,Furry Footwear
+127,2,Clothing
+127,8,Furry Footwear
+128,2,Clothing
+128,8,Furry Footwear
+129,2,Clothing
+129,8,Furry Footwear
+130,2,Clothing
+130,8,Furry Footwear
+131,2,Clothing
+131,8,Furry Footwear
+132,2,Clothing
+132,8,Furry Footwear
+133,2,Clothing
+133,8,Furry Footwear
+134,2,Clothing
+134,8,Furry Footwear
+135,2,Clothing
+135,8,Furry Footwear
+136,2,Clothing
+136,8,Furry Footwear
+137,2,Clothing
+137,8,Furry Footwear
+138,2,Clothing
+138,8,Furry Footwear
+139,2,Clothing
+139,8,Furry Footwear
+140,2,Clothing
+140,8,Furry Footwear
+141,2,Clothing
+141,8,Furry Footwear
+142,2,Clothing
+142,1,Novelty Items
+143,2,Clothing
+143,1,Novelty Items
+144,2,Clothing
+144,1,Novelty Items
+145,2,Clothing
+145,1,Novelty Items
+146,2,Clothing
+146,1,Novelty Items
+147,2,Clothing
+147,1,Novelty Items
+148,2,Clothing
+148,1,Novelty Items
+149,2,Clothing
+149,1,Novelty Items
+150,9,Toys
+151,9,Toys
+152,9,Toys
+153,10,Packaging Materials
+154,10,Packaging Materials
+155,10,Packaging Materials
+156,10,Packaging Materials
+157,10,Packaging Materials
+158,10,Packaging Materials
+159,10,Packaging Materials
+160,10,Packaging Materials
+161,10,Packaging Materials
+162,10,Packaging Materials
+163,10,Packaging Materials
+164,10,Packaging Materials
+165,10,Packaging Materials
+166,10,Packaging Materials
+167,10,Packaging Materials
+168,10,Packaging Materials
+169,10,Packaging Materials
+170,10,Packaging Materials
+171,10,Packaging Materials
+172,10,Packaging Materials
+173,10,Packaging Materials
+174,10,Packaging Materials
+175,10,Packaging Materials
+176,10,Packaging Materials
+177,10,Packaging Materials
+178,10,Packaging Materials
+179,10,Packaging Materials
+180,10,Packaging Materials
+181,10,Packaging Materials
+182,10,Packaging Materials
+183,10,Packaging Materials
+184,10,Packaging Materials
+185,10,Packaging Materials
+186,10,Packaging Materials
+187,10,Packaging Materials
+188,10,Packaging Materials
+189,10,Packaging Materials
+190,10,Packaging Materials
+191,10,Packaging Materials
+192,10,Packaging Materials
+193,10,Packaging Materials
+194,10,Packaging Materials
+195,10,Packaging Materials
+196,10,Packaging Materials
+197,10,Packaging Materials
+198,10,Packaging Materials
+199,10,Packaging Materials
+200,10,Packaging Materials
+201,10,Packaging Materials
+202,10,Packaging Materials
+203,10,Packaging Materials
+204,10,Packaging Materials
+205,10,Packaging Materials
+206,10,Packaging Materials
+207,10,Packaging Materials
+208,10,Packaging Materials
+209,10,Packaging Materials
+210,10,Packaging Materials
+211,10,Packaging Materials
+212,10,Packaging Materials
+213,10,Packaging Materials
+214,10,Packaging Materials
+215,10,Packaging Materials
+216,10,Packaging Materials
+217,10,Packaging Materials
+218,10,Packaging Materials
+219,10,Packaging Materials
+220,1,Novelty Items
+221,1,Novelty Items
+222,1,Novelty Items
+223,1,Novelty Items
+224,1,Novelty Items
+225,1,Novelty Items
+226,1,Novelty Items
+227,1,Novelty Items

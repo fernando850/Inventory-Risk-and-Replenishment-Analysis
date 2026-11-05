@@ -46,3 +46,33 @@ The analysis identified nine products with less than 1.5 days of estimated inven
 Nine products showed critically low estimated inventory coverage, with StockItemID 86 having only 0.16 days of supply remaining at its historical sales rate. In contrast, several other products showed exceptionally high coverage, including estimates exceeding 90,000 days, suggesting potential excess inventory or inconsistencies in the sample data. These findings highlight the importance of evaluating demand alongside inventory levels, while further investigation of supplier lead times, outstanding purchase orders, and inventory data accuracy is necessary before recommending replenishment actions.
 
 **SQL Script:** [02_demand_coverage.sql](sql/02_demand_coverage.sql)
+
+## 3. Purchasing and Replenishment Analysis
+
+**Objective:** Identify outstanding supplier purchase orders and evaluate whether incoming inventory can address products at risk of stockouts.
+
+**Methodology:** Using SQL, I joined `Purchasing.PurchaseOrders`, `Purchasing.PurchaseOrderLines`, `Purchasing.Suppliers`, and `Warehouse.StockItems` to identify outstanding purchasing quantities and expected delivery dates. Purchase quantities were converted from outer packages into individual units using `QuantityPerOuter`. I then used Common Table Expressions (CTEs) to combine these results with the demand and inventory coverage analysis from Day 2.
+
+### Key Findings
+
+The analysis identified nine products with outstanding purchase orders, corresponding to the same nine products with less than 1.5 days of estimated inventory coverage.
+
+| StockItemID | Days of Supply | Outstanding Units | Expected Delivery |
+|---|---:|---:|---|
+| 86 | 0.16 | 45,216 | Jun 20, 2016 |
+| 80 | 0.54 | 21,972 | Jun 20, 2016 |
+| 184 | 0.60 | 41,850 | Jun 20, 2016 |
+| 78 | 0.86 | 44,004 | Jun 20, 2016 |
+| 193 | 1.20 | 67,296 | Jun 20, 2016 |
+| 95 | 1.31 | 21,924 | Jun 20, 2016 |
+| 98 | 1.41 | 44,604 | Jun 20, 2016 |
+| 204 | 1.43 | 32,600 | Jun 20, 2016 |
+| 77 | 1.49 | 40,812 | Jun 20, 2016 |
+
+### Business Insights
+
+All nine low-coverage products have outstanding purchase orders expected on June 20, 2016, four days after the latest recorded invoice. Assuming inventory balances correspond to June 16, these products may experience temporary stockouts before replenishment arrives. Additionally, outstanding purchasing quantities substantially exceed historical 90-day sales volumes, raising concerns about potential overstocking after delivery. These findings suggest a need to review purchasing quantities, delivery timing, and inventory data consistency before making replenishment decisions.
+
+**SQL Scripts:**
+- [03_purchasing.sql](sql/03_purchasing.sql) — Outstanding purchase orders and incoming inventory quantities.
+- [03b_purchasing_analysis.sql](sql/03b_purchasing.sql) — Combined purchasing and inventory coverage analysis using CTEs.
